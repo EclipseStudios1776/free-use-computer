@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "free-computer-use",
+  "version": "0.3.0",
+  "description": "Local Windows development bridge with 40 MCP tools, 1500 on-demand workflow cards and multi-project task coordination.",
+  "author": {
+    "name": "Eclipse Studios",
+    "email": "eclipsestudiosgames1776@gmail.com"
+  },
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "free-computer-use",
+        "shortDescription": "Local workspace bridge",
+        "longDescription": "Work with up to ten locally registered projects, inspect code and Git, use 1500 on-demand workflow cards, coordinate role records, and request approved GUI operations and sandboxed Python. Requires a supported local executor; no changes to ChatGPT quotas.",
+        "developerName": "Eclipse Studios",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": "Inspect my selected local project and report what is available."
+      }
+    }
+  }
+}

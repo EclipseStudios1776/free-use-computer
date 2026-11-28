@@ -1,0 +1,1 @@
+{"$schema":"https://agent-plugins.org/schemas/1.0.0/mcp.schema.json","mcpServers":{"free-computer-use":{"type":"stdio","command":"python","args":["-u","${PLUGIN_ROOT}/server/bridge.py"],"cwd":"${PLUGIN_ROOT}"}}}

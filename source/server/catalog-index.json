@@ -1,0 +1,7502 @@
+[
+  {
+    "id": "python.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "python"
+  },
+  {
+    "id": "python.architecture",
+    "title": "Review architecture",
+    "profile": "python"
+  },
+  {
+    "id": "python.dependencies",
+    "title": "Audit dependencies",
+    "profile": "python"
+  },
+  {
+    "id": "python.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "python"
+  },
+  {
+    "id": "python.build",
+    "title": "Check build readiness",
+    "profile": "python"
+  },
+  {
+    "id": "python.test",
+    "title": "Verify tests",
+    "profile": "python"
+  },
+  {
+    "id": "python.lint",
+    "title": "Review lint workflow",
+    "profile": "python"
+  },
+  {
+    "id": "python.format",
+    "title": "Review formatting",
+    "profile": "python"
+  },
+  {
+    "id": "python.types",
+    "title": "Review type contracts",
+    "profile": "python"
+  },
+  {
+    "id": "python.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "python"
+  },
+  {
+    "id": "python.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "python"
+  },
+  {
+    "id": "python.configuration",
+    "title": "Review configuration",
+    "profile": "python"
+  },
+  {
+    "id": "python.errors",
+    "title": "Audit error handling",
+    "profile": "python"
+  },
+  {
+    "id": "python.logging",
+    "title": "Review logging",
+    "profile": "python"
+  },
+  {
+    "id": "python.validation",
+    "title": "Check input validation",
+    "profile": "python"
+  },
+  {
+    "id": "python.serialization",
+    "title": "Review serialization",
+    "profile": "python"
+  },
+  {
+    "id": "python.state",
+    "title": "Review state management",
+    "profile": "python"
+  },
+  {
+    "id": "python.concurrency",
+    "title": "Review concurrency",
+    "profile": "python"
+  },
+  {
+    "id": "python.resources",
+    "title": "Review resource lifetime",
+    "profile": "python"
+  },
+  {
+    "id": "python.performance",
+    "title": "Plan performance profiling",
+    "profile": "python"
+  },
+  {
+    "id": "python.memory",
+    "title": "Review memory usage",
+    "profile": "python"
+  },
+  {
+    "id": "python.startup",
+    "title": "Review startup latency",
+    "profile": "python"
+  },
+  {
+    "id": "python.io",
+    "title": "Review IO boundaries",
+    "profile": "python"
+  },
+  {
+    "id": "python.cache",
+    "title": "Review cache semantics",
+    "profile": "python"
+  },
+  {
+    "id": "python.security",
+    "title": "Review security boundaries",
+    "profile": "python"
+  },
+  {
+    "id": "python.permissions",
+    "title": "Review permission checks",
+    "profile": "python"
+  },
+  {
+    "id": "python.privacy",
+    "title": "Review data minimization",
+    "profile": "python"
+  },
+  {
+    "id": "python.accessibility",
+    "title": "Review accessibility",
+    "profile": "python"
+  },
+  {
+    "id": "python.ui",
+    "title": "Review interface",
+    "profile": "python"
+  },
+  {
+    "id": "python.ux",
+    "title": "Review interaction flow",
+    "profile": "python"
+  },
+  {
+    "id": "python.api",
+    "title": "Review API contract",
+    "profile": "python"
+  },
+  {
+    "id": "python.integration",
+    "title": "Review integrations",
+    "profile": "python"
+  },
+  {
+    "id": "python.compatibility",
+    "title": "Review compatibility",
+    "profile": "python"
+  },
+  {
+    "id": "python.portability",
+    "title": "Review portability",
+    "profile": "python"
+  },
+  {
+    "id": "python.regression",
+    "title": "Investigate regression",
+    "profile": "python"
+  },
+  {
+    "id": "python.diff",
+    "title": "Review working changes",
+    "profile": "python"
+  },
+  {
+    "id": "python.refactor",
+    "title": "Plan refactoring",
+    "profile": "python"
+  },
+  {
+    "id": "python.complexity",
+    "title": "Review complexity",
+    "profile": "python"
+  },
+  {
+    "id": "python.deadcode",
+    "title": "Investigate unused code",
+    "profile": "python"
+  },
+  {
+    "id": "python.documentation",
+    "title": "Review documentation",
+    "profile": "python"
+  },
+  {
+    "id": "python.examples",
+    "title": "Review examples",
+    "profile": "python"
+  },
+  {
+    "id": "python.fixtures",
+    "title": "Review test fixtures",
+    "profile": "python"
+  },
+  {
+    "id": "python.edgecases",
+    "title": "Design edge cases",
+    "profile": "python"
+  },
+  {
+    "id": "python.repro",
+    "title": "Create reproduction plan",
+    "profile": "python"
+  },
+  {
+    "id": "python.release",
+    "title": "Review release readiness",
+    "profile": "python"
+  },
+  {
+    "id": "python.ci",
+    "title": "Review continuous integration",
+    "profile": "python"
+  },
+  {
+    "id": "python.migration",
+    "title": "Review migration plan",
+    "profile": "python"
+  },
+  {
+    "id": "python.observability",
+    "title": "Review observability",
+    "profile": "python"
+  },
+  {
+    "id": "python.quality",
+    "title": "Create quality checklist",
+    "profile": "python"
+  },
+  {
+    "id": "python.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "python"
+  },
+  {
+    "id": "rust.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.architecture",
+    "title": "Review architecture",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.dependencies",
+    "title": "Audit dependencies",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.build",
+    "title": "Check build readiness",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.test",
+    "title": "Verify tests",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.lint",
+    "title": "Review lint workflow",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.format",
+    "title": "Review formatting",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.types",
+    "title": "Review type contracts",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.configuration",
+    "title": "Review configuration",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.errors",
+    "title": "Audit error handling",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.logging",
+    "title": "Review logging",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.validation",
+    "title": "Check input validation",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.serialization",
+    "title": "Review serialization",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.state",
+    "title": "Review state management",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.concurrency",
+    "title": "Review concurrency",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.resources",
+    "title": "Review resource lifetime",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.performance",
+    "title": "Plan performance profiling",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.memory",
+    "title": "Review memory usage",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.startup",
+    "title": "Review startup latency",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.io",
+    "title": "Review IO boundaries",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.cache",
+    "title": "Review cache semantics",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.security",
+    "title": "Review security boundaries",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.permissions",
+    "title": "Review permission checks",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.privacy",
+    "title": "Review data minimization",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.accessibility",
+    "title": "Review accessibility",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.ui",
+    "title": "Review interface",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.ux",
+    "title": "Review interaction flow",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.api",
+    "title": "Review API contract",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.integration",
+    "title": "Review integrations",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.compatibility",
+    "title": "Review compatibility",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.portability",
+    "title": "Review portability",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.regression",
+    "title": "Investigate regression",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.diff",
+    "title": "Review working changes",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.refactor",
+    "title": "Plan refactoring",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.complexity",
+    "title": "Review complexity",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.deadcode",
+    "title": "Investigate unused code",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.documentation",
+    "title": "Review documentation",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.examples",
+    "title": "Review examples",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.fixtures",
+    "title": "Review test fixtures",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.edgecases",
+    "title": "Design edge cases",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.repro",
+    "title": "Create reproduction plan",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.release",
+    "title": "Review release readiness",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.ci",
+    "title": "Review continuous integration",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.migration",
+    "title": "Review migration plan",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.observability",
+    "title": "Review observability",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.quality",
+    "title": "Create quality checklist",
+    "profile": "rust"
+  },
+  {
+    "id": "rust.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "rust"
+  },
+  {
+    "id": "cpp.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.architecture",
+    "title": "Review architecture",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.dependencies",
+    "title": "Audit dependencies",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.build",
+    "title": "Check build readiness",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.test",
+    "title": "Verify tests",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.lint",
+    "title": "Review lint workflow",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.format",
+    "title": "Review formatting",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.types",
+    "title": "Review type contracts",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.configuration",
+    "title": "Review configuration",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.errors",
+    "title": "Audit error handling",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.logging",
+    "title": "Review logging",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.validation",
+    "title": "Check input validation",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.serialization",
+    "title": "Review serialization",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.state",
+    "title": "Review state management",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.concurrency",
+    "title": "Review concurrency",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.resources",
+    "title": "Review resource lifetime",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.performance",
+    "title": "Plan performance profiling",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.memory",
+    "title": "Review memory usage",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.startup",
+    "title": "Review startup latency",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.io",
+    "title": "Review IO boundaries",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.cache",
+    "title": "Review cache semantics",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.security",
+    "title": "Review security boundaries",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.permissions",
+    "title": "Review permission checks",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.privacy",
+    "title": "Review data minimization",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.accessibility",
+    "title": "Review accessibility",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.ui",
+    "title": "Review interface",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.ux",
+    "title": "Review interaction flow",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.api",
+    "title": "Review API contract",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.integration",
+    "title": "Review integrations",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.compatibility",
+    "title": "Review compatibility",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.portability",
+    "title": "Review portability",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.regression",
+    "title": "Investigate regression",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.diff",
+    "title": "Review working changes",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.refactor",
+    "title": "Plan refactoring",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.complexity",
+    "title": "Review complexity",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.deadcode",
+    "title": "Investigate unused code",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.documentation",
+    "title": "Review documentation",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.examples",
+    "title": "Review examples",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.fixtures",
+    "title": "Review test fixtures",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.edgecases",
+    "title": "Design edge cases",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.repro",
+    "title": "Create reproduction plan",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.release",
+    "title": "Review release readiness",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.ci",
+    "title": "Review continuous integration",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.migration",
+    "title": "Review migration plan",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.observability",
+    "title": "Review observability",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.quality",
+    "title": "Create quality checklist",
+    "profile": "cpp"
+  },
+  {
+    "id": "cpp.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "cpp"
+  },
+  {
+    "id": "c.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "c"
+  },
+  {
+    "id": "c.architecture",
+    "title": "Review architecture",
+    "profile": "c"
+  },
+  {
+    "id": "c.dependencies",
+    "title": "Audit dependencies",
+    "profile": "c"
+  },
+  {
+    "id": "c.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "c"
+  },
+  {
+    "id": "c.build",
+    "title": "Check build readiness",
+    "profile": "c"
+  },
+  {
+    "id": "c.test",
+    "title": "Verify tests",
+    "profile": "c"
+  },
+  {
+    "id": "c.lint",
+    "title": "Review lint workflow",
+    "profile": "c"
+  },
+  {
+    "id": "c.format",
+    "title": "Review formatting",
+    "profile": "c"
+  },
+  {
+    "id": "c.types",
+    "title": "Review type contracts",
+    "profile": "c"
+  },
+  {
+    "id": "c.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "c"
+  },
+  {
+    "id": "c.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "c"
+  },
+  {
+    "id": "c.configuration",
+    "title": "Review configuration",
+    "profile": "c"
+  },
+  {
+    "id": "c.errors",
+    "title": "Audit error handling",
+    "profile": "c"
+  },
+  {
+    "id": "c.logging",
+    "title": "Review logging",
+    "profile": "c"
+  },
+  {
+    "id": "c.validation",
+    "title": "Check input validation",
+    "profile": "c"
+  },
+  {
+    "id": "c.serialization",
+    "title": "Review serialization",
+    "profile": "c"
+  },
+  {
+    "id": "c.state",
+    "title": "Review state management",
+    "profile": "c"
+  },
+  {
+    "id": "c.concurrency",
+    "title": "Review concurrency",
+    "profile": "c"
+  },
+  {
+    "id": "c.resources",
+    "title": "Review resource lifetime",
+    "profile": "c"
+  },
+  {
+    "id": "c.performance",
+    "title": "Plan performance profiling",
+    "profile": "c"
+  },
+  {
+    "id": "c.memory",
+    "title": "Review memory usage",
+    "profile": "c"
+  },
+  {
+    "id": "c.startup",
+    "title": "Review startup latency",
+    "profile": "c"
+  },
+  {
+    "id": "c.io",
+    "title": "Review IO boundaries",
+    "profile": "c"
+  },
+  {
+    "id": "c.cache",
+    "title": "Review cache semantics",
+    "profile": "c"
+  },
+  {
+    "id": "c.security",
+    "title": "Review security boundaries",
+    "profile": "c"
+  },
+  {
+    "id": "c.permissions",
+    "title": "Review permission checks",
+    "profile": "c"
+  },
+  {
+    "id": "c.privacy",
+    "title": "Review data minimization",
+    "profile": "c"
+  },
+  {
+    "id": "c.accessibility",
+    "title": "Review accessibility",
+    "profile": "c"
+  },
+  {
+    "id": "c.ui",
+    "title": "Review interface",
+    "profile": "c"
+  },
+  {
+    "id": "c.ux",
+    "title": "Review interaction flow",
+    "profile": "c"
+  },
+  {
+    "id": "c.api",
+    "title": "Review API contract",
+    "profile": "c"
+  },
+  {
+    "id": "c.integration",
+    "title": "Review integrations",
+    "profile": "c"
+  },
+  {
+    "id": "c.compatibility",
+    "title": "Review compatibility",
+    "profile": "c"
+  },
+  {
+    "id": "c.portability",
+    "title": "Review portability",
+    "profile": "c"
+  },
+  {
+    "id": "c.regression",
+    "title": "Investigate regression",
+    "profile": "c"
+  },
+  {
+    "id": "c.diff",
+    "title": "Review working changes",
+    "profile": "c"
+  },
+  {
+    "id": "c.refactor",
+    "title": "Plan refactoring",
+    "profile": "c"
+  },
+  {
+    "id": "c.complexity",
+    "title": "Review complexity",
+    "profile": "c"
+  },
+  {
+    "id": "c.deadcode",
+    "title": "Investigate unused code",
+    "profile": "c"
+  },
+  {
+    "id": "c.documentation",
+    "title": "Review documentation",
+    "profile": "c"
+  },
+  {
+    "id": "c.examples",
+    "title": "Review examples",
+    "profile": "c"
+  },
+  {
+    "id": "c.fixtures",
+    "title": "Review test fixtures",
+    "profile": "c"
+  },
+  {
+    "id": "c.edgecases",
+    "title": "Design edge cases",
+    "profile": "c"
+  },
+  {
+    "id": "c.repro",
+    "title": "Create reproduction plan",
+    "profile": "c"
+  },
+  {
+    "id": "c.release",
+    "title": "Review release readiness",
+    "profile": "c"
+  },
+  {
+    "id": "c.ci",
+    "title": "Review continuous integration",
+    "profile": "c"
+  },
+  {
+    "id": "c.migration",
+    "title": "Review migration plan",
+    "profile": "c"
+  },
+  {
+    "id": "c.observability",
+    "title": "Review observability",
+    "profile": "c"
+  },
+  {
+    "id": "c.quality",
+    "title": "Create quality checklist",
+    "profile": "c"
+  },
+  {
+    "id": "c.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "c"
+  },
+  {
+    "id": "csharp.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.architecture",
+    "title": "Review architecture",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.dependencies",
+    "title": "Audit dependencies",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.build",
+    "title": "Check build readiness",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.test",
+    "title": "Verify tests",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.lint",
+    "title": "Review lint workflow",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.format",
+    "title": "Review formatting",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.types",
+    "title": "Review type contracts",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.configuration",
+    "title": "Review configuration",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.errors",
+    "title": "Audit error handling",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.logging",
+    "title": "Review logging",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.validation",
+    "title": "Check input validation",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.serialization",
+    "title": "Review serialization",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.state",
+    "title": "Review state management",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.concurrency",
+    "title": "Review concurrency",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.resources",
+    "title": "Review resource lifetime",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.performance",
+    "title": "Plan performance profiling",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.memory",
+    "title": "Review memory usage",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.startup",
+    "title": "Review startup latency",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.io",
+    "title": "Review IO boundaries",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.cache",
+    "title": "Review cache semantics",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.security",
+    "title": "Review security boundaries",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.permissions",
+    "title": "Review permission checks",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.privacy",
+    "title": "Review data minimization",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.accessibility",
+    "title": "Review accessibility",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.ui",
+    "title": "Review interface",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.ux",
+    "title": "Review interaction flow",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.api",
+    "title": "Review API contract",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.integration",
+    "title": "Review integrations",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.compatibility",
+    "title": "Review compatibility",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.portability",
+    "title": "Review portability",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.regression",
+    "title": "Investigate regression",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.diff",
+    "title": "Review working changes",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.refactor",
+    "title": "Plan refactoring",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.complexity",
+    "title": "Review complexity",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.deadcode",
+    "title": "Investigate unused code",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.documentation",
+    "title": "Review documentation",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.examples",
+    "title": "Review examples",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.fixtures",
+    "title": "Review test fixtures",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.edgecases",
+    "title": "Design edge cases",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.repro",
+    "title": "Create reproduction plan",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.release",
+    "title": "Review release readiness",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.ci",
+    "title": "Review continuous integration",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.migration",
+    "title": "Review migration plan",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.observability",
+    "title": "Review observability",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.quality",
+    "title": "Create quality checklist",
+    "profile": "csharp"
+  },
+  {
+    "id": "csharp.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "csharp"
+  },
+  {
+    "id": "java.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "java"
+  },
+  {
+    "id": "java.architecture",
+    "title": "Review architecture",
+    "profile": "java"
+  },
+  {
+    "id": "java.dependencies",
+    "title": "Audit dependencies",
+    "profile": "java"
+  },
+  {
+    "id": "java.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "java"
+  },
+  {
+    "id": "java.build",
+    "title": "Check build readiness",
+    "profile": "java"
+  },
+  {
+    "id": "java.test",
+    "title": "Verify tests",
+    "profile": "java"
+  },
+  {
+    "id": "java.lint",
+    "title": "Review lint workflow",
+    "profile": "java"
+  },
+  {
+    "id": "java.format",
+    "title": "Review formatting",
+    "profile": "java"
+  },
+  {
+    "id": "java.types",
+    "title": "Review type contracts",
+    "profile": "java"
+  },
+  {
+    "id": "java.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "java"
+  },
+  {
+    "id": "java.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "java"
+  },
+  {
+    "id": "java.configuration",
+    "title": "Review configuration",
+    "profile": "java"
+  },
+  {
+    "id": "java.errors",
+    "title": "Audit error handling",
+    "profile": "java"
+  },
+  {
+    "id": "java.logging",
+    "title": "Review logging",
+    "profile": "java"
+  },
+  {
+    "id": "java.validation",
+    "title": "Check input validation",
+    "profile": "java"
+  },
+  {
+    "id": "java.serialization",
+    "title": "Review serialization",
+    "profile": "java"
+  },
+  {
+    "id": "java.state",
+    "title": "Review state management",
+    "profile": "java"
+  },
+  {
+    "id": "java.concurrency",
+    "title": "Review concurrency",
+    "profile": "java"
+  },
+  {
+    "id": "java.resources",
+    "title": "Review resource lifetime",
+    "profile": "java"
+  },
+  {
+    "id": "java.performance",
+    "title": "Plan performance profiling",
+    "profile": "java"
+  },
+  {
+    "id": "java.memory",
+    "title": "Review memory usage",
+    "profile": "java"
+  },
+  {
+    "id": "java.startup",
+    "title": "Review startup latency",
+    "profile": "java"
+  },
+  {
+    "id": "java.io",
+    "title": "Review IO boundaries",
+    "profile": "java"
+  },
+  {
+    "id": "java.cache",
+    "title": "Review cache semantics",
+    "profile": "java"
+  },
+  {
+    "id": "java.security",
+    "title": "Review security boundaries",
+    "profile": "java"
+  },
+  {
+    "id": "java.permissions",
+    "title": "Review permission checks",
+    "profile": "java"
+  },
+  {
+    "id": "java.privacy",
+    "title": "Review data minimization",
+    "profile": "java"
+  },
+  {
+    "id": "java.accessibility",
+    "title": "Review accessibility",
+    "profile": "java"
+  },
+  {
+    "id": "java.ui",
+    "title": "Review interface",
+    "profile": "java"
+  },
+  {
+    "id": "java.ux",
+    "title": "Review interaction flow",
+    "profile": "java"
+  },
+  {
+    "id": "java.api",
+    "title": "Review API contract",
+    "profile": "java"
+  },
+  {
+    "id": "java.integration",
+    "title": "Review integrations",
+    "profile": "java"
+  },
+  {
+    "id": "java.compatibility",
+    "title": "Review compatibility",
+    "profile": "java"
+  },
+  {
+    "id": "java.portability",
+    "title": "Review portability",
+    "profile": "java"
+  },
+  {
+    "id": "java.regression",
+    "title": "Investigate regression",
+    "profile": "java"
+  },
+  {
+    "id": "java.diff",
+    "title": "Review working changes",
+    "profile": "java"
+  },
+  {
+    "id": "java.refactor",
+    "title": "Plan refactoring",
+    "profile": "java"
+  },
+  {
+    "id": "java.complexity",
+    "title": "Review complexity",
+    "profile": "java"
+  },
+  {
+    "id": "java.deadcode",
+    "title": "Investigate unused code",
+    "profile": "java"
+  },
+  {
+    "id": "java.documentation",
+    "title": "Review documentation",
+    "profile": "java"
+  },
+  {
+    "id": "java.examples",
+    "title": "Review examples",
+    "profile": "java"
+  },
+  {
+    "id": "java.fixtures",
+    "title": "Review test fixtures",
+    "profile": "java"
+  },
+  {
+    "id": "java.edgecases",
+    "title": "Design edge cases",
+    "profile": "java"
+  },
+  {
+    "id": "java.repro",
+    "title": "Create reproduction plan",
+    "profile": "java"
+  },
+  {
+    "id": "java.release",
+    "title": "Review release readiness",
+    "profile": "java"
+  },
+  {
+    "id": "java.ci",
+    "title": "Review continuous integration",
+    "profile": "java"
+  },
+  {
+    "id": "java.migration",
+    "title": "Review migration plan",
+    "profile": "java"
+  },
+  {
+    "id": "java.observability",
+    "title": "Review observability",
+    "profile": "java"
+  },
+  {
+    "id": "java.quality",
+    "title": "Create quality checklist",
+    "profile": "java"
+  },
+  {
+    "id": "java.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "java"
+  },
+  {
+    "id": "kotlin.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.architecture",
+    "title": "Review architecture",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.dependencies",
+    "title": "Audit dependencies",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.build",
+    "title": "Check build readiness",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.test",
+    "title": "Verify tests",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.lint",
+    "title": "Review lint workflow",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.format",
+    "title": "Review formatting",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.types",
+    "title": "Review type contracts",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.configuration",
+    "title": "Review configuration",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.errors",
+    "title": "Audit error handling",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.logging",
+    "title": "Review logging",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.validation",
+    "title": "Check input validation",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.serialization",
+    "title": "Review serialization",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.state",
+    "title": "Review state management",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.concurrency",
+    "title": "Review concurrency",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.resources",
+    "title": "Review resource lifetime",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.performance",
+    "title": "Plan performance profiling",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.memory",
+    "title": "Review memory usage",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.startup",
+    "title": "Review startup latency",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.io",
+    "title": "Review IO boundaries",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.cache",
+    "title": "Review cache semantics",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.security",
+    "title": "Review security boundaries",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.permissions",
+    "title": "Review permission checks",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.privacy",
+    "title": "Review data minimization",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.accessibility",
+    "title": "Review accessibility",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.ui",
+    "title": "Review interface",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.ux",
+    "title": "Review interaction flow",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.api",
+    "title": "Review API contract",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.integration",
+    "title": "Review integrations",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.compatibility",
+    "title": "Review compatibility",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.portability",
+    "title": "Review portability",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.regression",
+    "title": "Investigate regression",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.diff",
+    "title": "Review working changes",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.refactor",
+    "title": "Plan refactoring",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.complexity",
+    "title": "Review complexity",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.deadcode",
+    "title": "Investigate unused code",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.documentation",
+    "title": "Review documentation",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.examples",
+    "title": "Review examples",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.fixtures",
+    "title": "Review test fixtures",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.edgecases",
+    "title": "Design edge cases",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.repro",
+    "title": "Create reproduction plan",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.release",
+    "title": "Review release readiness",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.ci",
+    "title": "Review continuous integration",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.migration",
+    "title": "Review migration plan",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.observability",
+    "title": "Review observability",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.quality",
+    "title": "Create quality checklist",
+    "profile": "kotlin"
+  },
+  {
+    "id": "kotlin.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "kotlin"
+  },
+  {
+    "id": "go.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "go"
+  },
+  {
+    "id": "go.architecture",
+    "title": "Review architecture",
+    "profile": "go"
+  },
+  {
+    "id": "go.dependencies",
+    "title": "Audit dependencies",
+    "profile": "go"
+  },
+  {
+    "id": "go.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "go"
+  },
+  {
+    "id": "go.build",
+    "title": "Check build readiness",
+    "profile": "go"
+  },
+  {
+    "id": "go.test",
+    "title": "Verify tests",
+    "profile": "go"
+  },
+  {
+    "id": "go.lint",
+    "title": "Review lint workflow",
+    "profile": "go"
+  },
+  {
+    "id": "go.format",
+    "title": "Review formatting",
+    "profile": "go"
+  },
+  {
+    "id": "go.types",
+    "title": "Review type contracts",
+    "profile": "go"
+  },
+  {
+    "id": "go.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "go"
+  },
+  {
+    "id": "go.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "go"
+  },
+  {
+    "id": "go.configuration",
+    "title": "Review configuration",
+    "profile": "go"
+  },
+  {
+    "id": "go.errors",
+    "title": "Audit error handling",
+    "profile": "go"
+  },
+  {
+    "id": "go.logging",
+    "title": "Review logging",
+    "profile": "go"
+  },
+  {
+    "id": "go.validation",
+    "title": "Check input validation",
+    "profile": "go"
+  },
+  {
+    "id": "go.serialization",
+    "title": "Review serialization",
+    "profile": "go"
+  },
+  {
+    "id": "go.state",
+    "title": "Review state management",
+    "profile": "go"
+  },
+  {
+    "id": "go.concurrency",
+    "title": "Review concurrency",
+    "profile": "go"
+  },
+  {
+    "id": "go.resources",
+    "title": "Review resource lifetime",
+    "profile": "go"
+  },
+  {
+    "id": "go.performance",
+    "title": "Plan performance profiling",
+    "profile": "go"
+  },
+  {
+    "id": "go.memory",
+    "title": "Review memory usage",
+    "profile": "go"
+  },
+  {
+    "id": "go.startup",
+    "title": "Review startup latency",
+    "profile": "go"
+  },
+  {
+    "id": "go.io",
+    "title": "Review IO boundaries",
+    "profile": "go"
+  },
+  {
+    "id": "go.cache",
+    "title": "Review cache semantics",
+    "profile": "go"
+  },
+  {
+    "id": "go.security",
+    "title": "Review security boundaries",
+    "profile": "go"
+  },
+  {
+    "id": "go.permissions",
+    "title": "Review permission checks",
+    "profile": "go"
+  },
+  {
+    "id": "go.privacy",
+    "title": "Review data minimization",
+    "profile": "go"
+  },
+  {
+    "id": "go.accessibility",
+    "title": "Review accessibility",
+    "profile": "go"
+  },
+  {
+    "id": "go.ui",
+    "title": "Review interface",
+    "profile": "go"
+  },
+  {
+    "id": "go.ux",
+    "title": "Review interaction flow",
+    "profile": "go"
+  },
+  {
+    "id": "go.api",
+    "title": "Review API contract",
+    "profile": "go"
+  },
+  {
+    "id": "go.integration",
+    "title": "Review integrations",
+    "profile": "go"
+  },
+  {
+    "id": "go.compatibility",
+    "title": "Review compatibility",
+    "profile": "go"
+  },
+  {
+    "id": "go.portability",
+    "title": "Review portability",
+    "profile": "go"
+  },
+  {
+    "id": "go.regression",
+    "title": "Investigate regression",
+    "profile": "go"
+  },
+  {
+    "id": "go.diff",
+    "title": "Review working changes",
+    "profile": "go"
+  },
+  {
+    "id": "go.refactor",
+    "title": "Plan refactoring",
+    "profile": "go"
+  },
+  {
+    "id": "go.complexity",
+    "title": "Review complexity",
+    "profile": "go"
+  },
+  {
+    "id": "go.deadcode",
+    "title": "Investigate unused code",
+    "profile": "go"
+  },
+  {
+    "id": "go.documentation",
+    "title": "Review documentation",
+    "profile": "go"
+  },
+  {
+    "id": "go.examples",
+    "title": "Review examples",
+    "profile": "go"
+  },
+  {
+    "id": "go.fixtures",
+    "title": "Review test fixtures",
+    "profile": "go"
+  },
+  {
+    "id": "go.edgecases",
+    "title": "Design edge cases",
+    "profile": "go"
+  },
+  {
+    "id": "go.repro",
+    "title": "Create reproduction plan",
+    "profile": "go"
+  },
+  {
+    "id": "go.release",
+    "title": "Review release readiness",
+    "profile": "go"
+  },
+  {
+    "id": "go.ci",
+    "title": "Review continuous integration",
+    "profile": "go"
+  },
+  {
+    "id": "go.migration",
+    "title": "Review migration plan",
+    "profile": "go"
+  },
+  {
+    "id": "go.observability",
+    "title": "Review observability",
+    "profile": "go"
+  },
+  {
+    "id": "go.quality",
+    "title": "Create quality checklist",
+    "profile": "go"
+  },
+  {
+    "id": "go.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "go"
+  },
+  {
+    "id": "typescript.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.architecture",
+    "title": "Review architecture",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.dependencies",
+    "title": "Audit dependencies",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.build",
+    "title": "Check build readiness",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.test",
+    "title": "Verify tests",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.lint",
+    "title": "Review lint workflow",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.format",
+    "title": "Review formatting",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.types",
+    "title": "Review type contracts",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.configuration",
+    "title": "Review configuration",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.errors",
+    "title": "Audit error handling",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.logging",
+    "title": "Review logging",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.validation",
+    "title": "Check input validation",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.serialization",
+    "title": "Review serialization",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.state",
+    "title": "Review state management",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.concurrency",
+    "title": "Review concurrency",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.resources",
+    "title": "Review resource lifetime",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.performance",
+    "title": "Plan performance profiling",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.memory",
+    "title": "Review memory usage",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.startup",
+    "title": "Review startup latency",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.io",
+    "title": "Review IO boundaries",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.cache",
+    "title": "Review cache semantics",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.security",
+    "title": "Review security boundaries",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.permissions",
+    "title": "Review permission checks",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.privacy",
+    "title": "Review data minimization",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.accessibility",
+    "title": "Review accessibility",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.ui",
+    "title": "Review interface",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.ux",
+    "title": "Review interaction flow",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.api",
+    "title": "Review API contract",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.integration",
+    "title": "Review integrations",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.compatibility",
+    "title": "Review compatibility",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.portability",
+    "title": "Review portability",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.regression",
+    "title": "Investigate regression",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.diff",
+    "title": "Review working changes",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.refactor",
+    "title": "Plan refactoring",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.complexity",
+    "title": "Review complexity",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.deadcode",
+    "title": "Investigate unused code",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.documentation",
+    "title": "Review documentation",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.examples",
+    "title": "Review examples",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.fixtures",
+    "title": "Review test fixtures",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.edgecases",
+    "title": "Design edge cases",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.repro",
+    "title": "Create reproduction plan",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.release",
+    "title": "Review release readiness",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.ci",
+    "title": "Review continuous integration",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.migration",
+    "title": "Review migration plan",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.observability",
+    "title": "Review observability",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.quality",
+    "title": "Create quality checklist",
+    "profile": "typescript"
+  },
+  {
+    "id": "typescript.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "typescript"
+  },
+  {
+    "id": "javascript.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.architecture",
+    "title": "Review architecture",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.dependencies",
+    "title": "Audit dependencies",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.build",
+    "title": "Check build readiness",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.test",
+    "title": "Verify tests",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.lint",
+    "title": "Review lint workflow",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.format",
+    "title": "Review formatting",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.types",
+    "title": "Review type contracts",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.configuration",
+    "title": "Review configuration",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.errors",
+    "title": "Audit error handling",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.logging",
+    "title": "Review logging",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.validation",
+    "title": "Check input validation",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.serialization",
+    "title": "Review serialization",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.state",
+    "title": "Review state management",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.concurrency",
+    "title": "Review concurrency",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.resources",
+    "title": "Review resource lifetime",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.performance",
+    "title": "Plan performance profiling",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.memory",
+    "title": "Review memory usage",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.startup",
+    "title": "Review startup latency",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.io",
+    "title": "Review IO boundaries",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.cache",
+    "title": "Review cache semantics",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.security",
+    "title": "Review security boundaries",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.permissions",
+    "title": "Review permission checks",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.privacy",
+    "title": "Review data minimization",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.accessibility",
+    "title": "Review accessibility",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.ui",
+    "title": "Review interface",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.ux",
+    "title": "Review interaction flow",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.api",
+    "title": "Review API contract",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.integration",
+    "title": "Review integrations",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.compatibility",
+    "title": "Review compatibility",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.portability",
+    "title": "Review portability",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.regression",
+    "title": "Investigate regression",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.diff",
+    "title": "Review working changes",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.refactor",
+    "title": "Plan refactoring",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.complexity",
+    "title": "Review complexity",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.deadcode",
+    "title": "Investigate unused code",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.documentation",
+    "title": "Review documentation",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.examples",
+    "title": "Review examples",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.fixtures",
+    "title": "Review test fixtures",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.edgecases",
+    "title": "Design edge cases",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.repro",
+    "title": "Create reproduction plan",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.release",
+    "title": "Review release readiness",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.ci",
+    "title": "Review continuous integration",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.migration",
+    "title": "Review migration plan",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.observability",
+    "title": "Review observability",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.quality",
+    "title": "Create quality checklist",
+    "profile": "javascript"
+  },
+  {
+    "id": "javascript.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "javascript"
+  },
+  {
+    "id": "react.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "react"
+  },
+  {
+    "id": "react.architecture",
+    "title": "Review architecture",
+    "profile": "react"
+  },
+  {
+    "id": "react.dependencies",
+    "title": "Audit dependencies",
+    "profile": "react"
+  },
+  {
+    "id": "react.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "react"
+  },
+  {
+    "id": "react.build",
+    "title": "Check build readiness",
+    "profile": "react"
+  },
+  {
+    "id": "react.test",
+    "title": "Verify tests",
+    "profile": "react"
+  },
+  {
+    "id": "react.lint",
+    "title": "Review lint workflow",
+    "profile": "react"
+  },
+  {
+    "id": "react.format",
+    "title": "Review formatting",
+    "profile": "react"
+  },
+  {
+    "id": "react.types",
+    "title": "Review type contracts",
+    "profile": "react"
+  },
+  {
+    "id": "react.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "react"
+  },
+  {
+    "id": "react.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "react"
+  },
+  {
+    "id": "react.configuration",
+    "title": "Review configuration",
+    "profile": "react"
+  },
+  {
+    "id": "react.errors",
+    "title": "Audit error handling",
+    "profile": "react"
+  },
+  {
+    "id": "react.logging",
+    "title": "Review logging",
+    "profile": "react"
+  },
+  {
+    "id": "react.validation",
+    "title": "Check input validation",
+    "profile": "react"
+  },
+  {
+    "id": "react.serialization",
+    "title": "Review serialization",
+    "profile": "react"
+  },
+  {
+    "id": "react.state",
+    "title": "Review state management",
+    "profile": "react"
+  },
+  {
+    "id": "react.concurrency",
+    "title": "Review concurrency",
+    "profile": "react"
+  },
+  {
+    "id": "react.resources",
+    "title": "Review resource lifetime",
+    "profile": "react"
+  },
+  {
+    "id": "react.performance",
+    "title": "Plan performance profiling",
+    "profile": "react"
+  },
+  {
+    "id": "react.memory",
+    "title": "Review memory usage",
+    "profile": "react"
+  },
+  {
+    "id": "react.startup",
+    "title": "Review startup latency",
+    "profile": "react"
+  },
+  {
+    "id": "react.io",
+    "title": "Review IO boundaries",
+    "profile": "react"
+  },
+  {
+    "id": "react.cache",
+    "title": "Review cache semantics",
+    "profile": "react"
+  },
+  {
+    "id": "react.security",
+    "title": "Review security boundaries",
+    "profile": "react"
+  },
+  {
+    "id": "react.permissions",
+    "title": "Review permission checks",
+    "profile": "react"
+  },
+  {
+    "id": "react.privacy",
+    "title": "Review data minimization",
+    "profile": "react"
+  },
+  {
+    "id": "react.accessibility",
+    "title": "Review accessibility",
+    "profile": "react"
+  },
+  {
+    "id": "react.ui",
+    "title": "Review interface",
+    "profile": "react"
+  },
+  {
+    "id": "react.ux",
+    "title": "Review interaction flow",
+    "profile": "react"
+  },
+  {
+    "id": "react.api",
+    "title": "Review API contract",
+    "profile": "react"
+  },
+  {
+    "id": "react.integration",
+    "title": "Review integrations",
+    "profile": "react"
+  },
+  {
+    "id": "react.compatibility",
+    "title": "Review compatibility",
+    "profile": "react"
+  },
+  {
+    "id": "react.portability",
+    "title": "Review portability",
+    "profile": "react"
+  },
+  {
+    "id": "react.regression",
+    "title": "Investigate regression",
+    "profile": "react"
+  },
+  {
+    "id": "react.diff",
+    "title": "Review working changes",
+    "profile": "react"
+  },
+  {
+    "id": "react.refactor",
+    "title": "Plan refactoring",
+    "profile": "react"
+  },
+  {
+    "id": "react.complexity",
+    "title": "Review complexity",
+    "profile": "react"
+  },
+  {
+    "id": "react.deadcode",
+    "title": "Investigate unused code",
+    "profile": "react"
+  },
+  {
+    "id": "react.documentation",
+    "title": "Review documentation",
+    "profile": "react"
+  },
+  {
+    "id": "react.examples",
+    "title": "Review examples",
+    "profile": "react"
+  },
+  {
+    "id": "react.fixtures",
+    "title": "Review test fixtures",
+    "profile": "react"
+  },
+  {
+    "id": "react.edgecases",
+    "title": "Design edge cases",
+    "profile": "react"
+  },
+  {
+    "id": "react.repro",
+    "title": "Create reproduction plan",
+    "profile": "react"
+  },
+  {
+    "id": "react.release",
+    "title": "Review release readiness",
+    "profile": "react"
+  },
+  {
+    "id": "react.ci",
+    "title": "Review continuous integration",
+    "profile": "react"
+  },
+  {
+    "id": "react.migration",
+    "title": "Review migration plan",
+    "profile": "react"
+  },
+  {
+    "id": "react.observability",
+    "title": "Review observability",
+    "profile": "react"
+  },
+  {
+    "id": "react.quality",
+    "title": "Create quality checklist",
+    "profile": "react"
+  },
+  {
+    "id": "react.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "react"
+  },
+  {
+    "id": "vue.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.architecture",
+    "title": "Review architecture",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.dependencies",
+    "title": "Audit dependencies",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.build",
+    "title": "Check build readiness",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.test",
+    "title": "Verify tests",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.lint",
+    "title": "Review lint workflow",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.format",
+    "title": "Review formatting",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.types",
+    "title": "Review type contracts",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.configuration",
+    "title": "Review configuration",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.errors",
+    "title": "Audit error handling",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.logging",
+    "title": "Review logging",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.validation",
+    "title": "Check input validation",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.serialization",
+    "title": "Review serialization",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.state",
+    "title": "Review state management",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.concurrency",
+    "title": "Review concurrency",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.resources",
+    "title": "Review resource lifetime",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.performance",
+    "title": "Plan performance profiling",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.memory",
+    "title": "Review memory usage",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.startup",
+    "title": "Review startup latency",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.io",
+    "title": "Review IO boundaries",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.cache",
+    "title": "Review cache semantics",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.security",
+    "title": "Review security boundaries",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.permissions",
+    "title": "Review permission checks",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.privacy",
+    "title": "Review data minimization",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.accessibility",
+    "title": "Review accessibility",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.ui",
+    "title": "Review interface",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.ux",
+    "title": "Review interaction flow",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.api",
+    "title": "Review API contract",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.integration",
+    "title": "Review integrations",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.compatibility",
+    "title": "Review compatibility",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.portability",
+    "title": "Review portability",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.regression",
+    "title": "Investigate regression",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.diff",
+    "title": "Review working changes",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.refactor",
+    "title": "Plan refactoring",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.complexity",
+    "title": "Review complexity",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.deadcode",
+    "title": "Investigate unused code",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.documentation",
+    "title": "Review documentation",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.examples",
+    "title": "Review examples",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.fixtures",
+    "title": "Review test fixtures",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.edgecases",
+    "title": "Design edge cases",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.repro",
+    "title": "Create reproduction plan",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.release",
+    "title": "Review release readiness",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.ci",
+    "title": "Review continuous integration",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.migration",
+    "title": "Review migration plan",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.observability",
+    "title": "Review observability",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.quality",
+    "title": "Create quality checklist",
+    "profile": "vue"
+  },
+  {
+    "id": "vue.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "vue"
+  },
+  {
+    "id": "svelte.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.architecture",
+    "title": "Review architecture",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.dependencies",
+    "title": "Audit dependencies",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.build",
+    "title": "Check build readiness",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.test",
+    "title": "Verify tests",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.lint",
+    "title": "Review lint workflow",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.format",
+    "title": "Review formatting",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.types",
+    "title": "Review type contracts",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.configuration",
+    "title": "Review configuration",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.errors",
+    "title": "Audit error handling",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.logging",
+    "title": "Review logging",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.validation",
+    "title": "Check input validation",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.serialization",
+    "title": "Review serialization",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.state",
+    "title": "Review state management",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.concurrency",
+    "title": "Review concurrency",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.resources",
+    "title": "Review resource lifetime",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.performance",
+    "title": "Plan performance profiling",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.memory",
+    "title": "Review memory usage",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.startup",
+    "title": "Review startup latency",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.io",
+    "title": "Review IO boundaries",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.cache",
+    "title": "Review cache semantics",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.security",
+    "title": "Review security boundaries",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.permissions",
+    "title": "Review permission checks",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.privacy",
+    "title": "Review data minimization",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.accessibility",
+    "title": "Review accessibility",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.ui",
+    "title": "Review interface",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.ux",
+    "title": "Review interaction flow",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.api",
+    "title": "Review API contract",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.integration",
+    "title": "Review integrations",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.compatibility",
+    "title": "Review compatibility",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.portability",
+    "title": "Review portability",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.regression",
+    "title": "Investigate regression",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.diff",
+    "title": "Review working changes",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.refactor",
+    "title": "Plan refactoring",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.complexity",
+    "title": "Review complexity",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.deadcode",
+    "title": "Investigate unused code",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.documentation",
+    "title": "Review documentation",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.examples",
+    "title": "Review examples",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.fixtures",
+    "title": "Review test fixtures",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.edgecases",
+    "title": "Design edge cases",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.repro",
+    "title": "Create reproduction plan",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.release",
+    "title": "Review release readiness",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.ci",
+    "title": "Review continuous integration",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.migration",
+    "title": "Review migration plan",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.observability",
+    "title": "Review observability",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.quality",
+    "title": "Create quality checklist",
+    "profile": "svelte"
+  },
+  {
+    "id": "svelte.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "svelte"
+  },
+  {
+    "id": "angular.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.architecture",
+    "title": "Review architecture",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.dependencies",
+    "title": "Audit dependencies",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.build",
+    "title": "Check build readiness",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.test",
+    "title": "Verify tests",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.lint",
+    "title": "Review lint workflow",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.format",
+    "title": "Review formatting",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.types",
+    "title": "Review type contracts",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.configuration",
+    "title": "Review configuration",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.errors",
+    "title": "Audit error handling",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.logging",
+    "title": "Review logging",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.validation",
+    "title": "Check input validation",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.serialization",
+    "title": "Review serialization",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.state",
+    "title": "Review state management",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.concurrency",
+    "title": "Review concurrency",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.resources",
+    "title": "Review resource lifetime",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.performance",
+    "title": "Plan performance profiling",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.memory",
+    "title": "Review memory usage",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.startup",
+    "title": "Review startup latency",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.io",
+    "title": "Review IO boundaries",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.cache",
+    "title": "Review cache semantics",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.security",
+    "title": "Review security boundaries",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.permissions",
+    "title": "Review permission checks",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.privacy",
+    "title": "Review data minimization",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.accessibility",
+    "title": "Review accessibility",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.ui",
+    "title": "Review interface",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.ux",
+    "title": "Review interaction flow",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.api",
+    "title": "Review API contract",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.integration",
+    "title": "Review integrations",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.compatibility",
+    "title": "Review compatibility",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.portability",
+    "title": "Review portability",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.regression",
+    "title": "Investigate regression",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.diff",
+    "title": "Review working changes",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.refactor",
+    "title": "Plan refactoring",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.complexity",
+    "title": "Review complexity",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.deadcode",
+    "title": "Investigate unused code",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.documentation",
+    "title": "Review documentation",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.examples",
+    "title": "Review examples",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.fixtures",
+    "title": "Review test fixtures",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.edgecases",
+    "title": "Design edge cases",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.repro",
+    "title": "Create reproduction plan",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.release",
+    "title": "Review release readiness",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.ci",
+    "title": "Review continuous integration",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.migration",
+    "title": "Review migration plan",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.observability",
+    "title": "Review observability",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.quality",
+    "title": "Create quality checklist",
+    "profile": "angular"
+  },
+  {
+    "id": "angular.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "angular"
+  },
+  {
+    "id": "nextjs.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.architecture",
+    "title": "Review architecture",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.dependencies",
+    "title": "Audit dependencies",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.build",
+    "title": "Check build readiness",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.test",
+    "title": "Verify tests",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.lint",
+    "title": "Review lint workflow",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.format",
+    "title": "Review formatting",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.types",
+    "title": "Review type contracts",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.configuration",
+    "title": "Review configuration",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.errors",
+    "title": "Audit error handling",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.logging",
+    "title": "Review logging",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.validation",
+    "title": "Check input validation",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.serialization",
+    "title": "Review serialization",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.state",
+    "title": "Review state management",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.concurrency",
+    "title": "Review concurrency",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.resources",
+    "title": "Review resource lifetime",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.performance",
+    "title": "Plan performance profiling",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.memory",
+    "title": "Review memory usage",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.startup",
+    "title": "Review startup latency",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.io",
+    "title": "Review IO boundaries",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.cache",
+    "title": "Review cache semantics",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.security",
+    "title": "Review security boundaries",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.permissions",
+    "title": "Review permission checks",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.privacy",
+    "title": "Review data minimization",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.accessibility",
+    "title": "Review accessibility",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.ui",
+    "title": "Review interface",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.ux",
+    "title": "Review interaction flow",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.api",
+    "title": "Review API contract",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.integration",
+    "title": "Review integrations",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.compatibility",
+    "title": "Review compatibility",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.portability",
+    "title": "Review portability",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.regression",
+    "title": "Investigate regression",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.diff",
+    "title": "Review working changes",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.refactor",
+    "title": "Plan refactoring",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.complexity",
+    "title": "Review complexity",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.deadcode",
+    "title": "Investigate unused code",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.documentation",
+    "title": "Review documentation",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.examples",
+    "title": "Review examples",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.fixtures",
+    "title": "Review test fixtures",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.edgecases",
+    "title": "Design edge cases",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.repro",
+    "title": "Create reproduction plan",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.release",
+    "title": "Review release readiness",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.ci",
+    "title": "Review continuous integration",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.migration",
+    "title": "Review migration plan",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.observability",
+    "title": "Review observability",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.quality",
+    "title": "Create quality checklist",
+    "profile": "nextjs"
+  },
+  {
+    "id": "nextjs.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "nextjs"
+  },
+  {
+    "id": "node.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "node"
+  },
+  {
+    "id": "node.architecture",
+    "title": "Review architecture",
+    "profile": "node"
+  },
+  {
+    "id": "node.dependencies",
+    "title": "Audit dependencies",
+    "profile": "node"
+  },
+  {
+    "id": "node.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "node"
+  },
+  {
+    "id": "node.build",
+    "title": "Check build readiness",
+    "profile": "node"
+  },
+  {
+    "id": "node.test",
+    "title": "Verify tests",
+    "profile": "node"
+  },
+  {
+    "id": "node.lint",
+    "title": "Review lint workflow",
+    "profile": "node"
+  },
+  {
+    "id": "node.format",
+    "title": "Review formatting",
+    "profile": "node"
+  },
+  {
+    "id": "node.types",
+    "title": "Review type contracts",
+    "profile": "node"
+  },
+  {
+    "id": "node.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "node"
+  },
+  {
+    "id": "node.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "node"
+  },
+  {
+    "id": "node.configuration",
+    "title": "Review configuration",
+    "profile": "node"
+  },
+  {
+    "id": "node.errors",
+    "title": "Audit error handling",
+    "profile": "node"
+  },
+  {
+    "id": "node.logging",
+    "title": "Review logging",
+    "profile": "node"
+  },
+  {
+    "id": "node.validation",
+    "title": "Check input validation",
+    "profile": "node"
+  },
+  {
+    "id": "node.serialization",
+    "title": "Review serialization",
+    "profile": "node"
+  },
+  {
+    "id": "node.state",
+    "title": "Review state management",
+    "profile": "node"
+  },
+  {
+    "id": "node.concurrency",
+    "title": "Review concurrency",
+    "profile": "node"
+  },
+  {
+    "id": "node.resources",
+    "title": "Review resource lifetime",
+    "profile": "node"
+  },
+  {
+    "id": "node.performance",
+    "title": "Plan performance profiling",
+    "profile": "node"
+  },
+  {
+    "id": "node.memory",
+    "title": "Review memory usage",
+    "profile": "node"
+  },
+  {
+    "id": "node.startup",
+    "title": "Review startup latency",
+    "profile": "node"
+  },
+  {
+    "id": "node.io",
+    "title": "Review IO boundaries",
+    "profile": "node"
+  },
+  {
+    "id": "node.cache",
+    "title": "Review cache semantics",
+    "profile": "node"
+  },
+  {
+    "id": "node.security",
+    "title": "Review security boundaries",
+    "profile": "node"
+  },
+  {
+    "id": "node.permissions",
+    "title": "Review permission checks",
+    "profile": "node"
+  },
+  {
+    "id": "node.privacy",
+    "title": "Review data minimization",
+    "profile": "node"
+  },
+  {
+    "id": "node.accessibility",
+    "title": "Review accessibility",
+    "profile": "node"
+  },
+  {
+    "id": "node.ui",
+    "title": "Review interface",
+    "profile": "node"
+  },
+  {
+    "id": "node.ux",
+    "title": "Review interaction flow",
+    "profile": "node"
+  },
+  {
+    "id": "node.api",
+    "title": "Review API contract",
+    "profile": "node"
+  },
+  {
+    "id": "node.integration",
+    "title": "Review integrations",
+    "profile": "node"
+  },
+  {
+    "id": "node.compatibility",
+    "title": "Review compatibility",
+    "profile": "node"
+  },
+  {
+    "id": "node.portability",
+    "title": "Review portability",
+    "profile": "node"
+  },
+  {
+    "id": "node.regression",
+    "title": "Investigate regression",
+    "profile": "node"
+  },
+  {
+    "id": "node.diff",
+    "title": "Review working changes",
+    "profile": "node"
+  },
+  {
+    "id": "node.refactor",
+    "title": "Plan refactoring",
+    "profile": "node"
+  },
+  {
+    "id": "node.complexity",
+    "title": "Review complexity",
+    "profile": "node"
+  },
+  {
+    "id": "node.deadcode",
+    "title": "Investigate unused code",
+    "profile": "node"
+  },
+  {
+    "id": "node.documentation",
+    "title": "Review documentation",
+    "profile": "node"
+  },
+  {
+    "id": "node.examples",
+    "title": "Review examples",
+    "profile": "node"
+  },
+  {
+    "id": "node.fixtures",
+    "title": "Review test fixtures",
+    "profile": "node"
+  },
+  {
+    "id": "node.edgecases",
+    "title": "Design edge cases",
+    "profile": "node"
+  },
+  {
+    "id": "node.repro",
+    "title": "Create reproduction plan",
+    "profile": "node"
+  },
+  {
+    "id": "node.release",
+    "title": "Review release readiness",
+    "profile": "node"
+  },
+  {
+    "id": "node.ci",
+    "title": "Review continuous integration",
+    "profile": "node"
+  },
+  {
+    "id": "node.migration",
+    "title": "Review migration plan",
+    "profile": "node"
+  },
+  {
+    "id": "node.observability",
+    "title": "Review observability",
+    "profile": "node"
+  },
+  {
+    "id": "node.quality",
+    "title": "Create quality checklist",
+    "profile": "node"
+  },
+  {
+    "id": "node.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "node"
+  },
+  {
+    "id": "fastapi.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.architecture",
+    "title": "Review architecture",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.dependencies",
+    "title": "Audit dependencies",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.build",
+    "title": "Check build readiness",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.test",
+    "title": "Verify tests",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.lint",
+    "title": "Review lint workflow",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.format",
+    "title": "Review formatting",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.types",
+    "title": "Review type contracts",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.configuration",
+    "title": "Review configuration",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.errors",
+    "title": "Audit error handling",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.logging",
+    "title": "Review logging",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.validation",
+    "title": "Check input validation",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.serialization",
+    "title": "Review serialization",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.state",
+    "title": "Review state management",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.concurrency",
+    "title": "Review concurrency",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.resources",
+    "title": "Review resource lifetime",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.performance",
+    "title": "Plan performance profiling",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.memory",
+    "title": "Review memory usage",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.startup",
+    "title": "Review startup latency",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.io",
+    "title": "Review IO boundaries",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.cache",
+    "title": "Review cache semantics",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.security",
+    "title": "Review security boundaries",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.permissions",
+    "title": "Review permission checks",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.privacy",
+    "title": "Review data minimization",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.accessibility",
+    "title": "Review accessibility",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.ui",
+    "title": "Review interface",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.ux",
+    "title": "Review interaction flow",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.api",
+    "title": "Review API contract",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.integration",
+    "title": "Review integrations",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.compatibility",
+    "title": "Review compatibility",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.portability",
+    "title": "Review portability",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.regression",
+    "title": "Investigate regression",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.diff",
+    "title": "Review working changes",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.refactor",
+    "title": "Plan refactoring",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.complexity",
+    "title": "Review complexity",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.deadcode",
+    "title": "Investigate unused code",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.documentation",
+    "title": "Review documentation",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.examples",
+    "title": "Review examples",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.fixtures",
+    "title": "Review test fixtures",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.edgecases",
+    "title": "Design edge cases",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.repro",
+    "title": "Create reproduction plan",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.release",
+    "title": "Review release readiness",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.ci",
+    "title": "Review continuous integration",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.migration",
+    "title": "Review migration plan",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.observability",
+    "title": "Review observability",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.quality",
+    "title": "Create quality checklist",
+    "profile": "fastapi"
+  },
+  {
+    "id": "fastapi.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "fastapi"
+  },
+  {
+    "id": "django.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "django"
+  },
+  {
+    "id": "django.architecture",
+    "title": "Review architecture",
+    "profile": "django"
+  },
+  {
+    "id": "django.dependencies",
+    "title": "Audit dependencies",
+    "profile": "django"
+  },
+  {
+    "id": "django.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "django"
+  },
+  {
+    "id": "django.build",
+    "title": "Check build readiness",
+    "profile": "django"
+  },
+  {
+    "id": "django.test",
+    "title": "Verify tests",
+    "profile": "django"
+  },
+  {
+    "id": "django.lint",
+    "title": "Review lint workflow",
+    "profile": "django"
+  },
+  {
+    "id": "django.format",
+    "title": "Review formatting",
+    "profile": "django"
+  },
+  {
+    "id": "django.types",
+    "title": "Review type contracts",
+    "profile": "django"
+  },
+  {
+    "id": "django.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "django"
+  },
+  {
+    "id": "django.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "django"
+  },
+  {
+    "id": "django.configuration",
+    "title": "Review configuration",
+    "profile": "django"
+  },
+  {
+    "id": "django.errors",
+    "title": "Audit error handling",
+    "profile": "django"
+  },
+  {
+    "id": "django.logging",
+    "title": "Review logging",
+    "profile": "django"
+  },
+  {
+    "id": "django.validation",
+    "title": "Check input validation",
+    "profile": "django"
+  },
+  {
+    "id": "django.serialization",
+    "title": "Review serialization",
+    "profile": "django"
+  },
+  {
+    "id": "django.state",
+    "title": "Review state management",
+    "profile": "django"
+  },
+  {
+    "id": "django.concurrency",
+    "title": "Review concurrency",
+    "profile": "django"
+  },
+  {
+    "id": "django.resources",
+    "title": "Review resource lifetime",
+    "profile": "django"
+  },
+  {
+    "id": "django.performance",
+    "title": "Plan performance profiling",
+    "profile": "django"
+  },
+  {
+    "id": "django.memory",
+    "title": "Review memory usage",
+    "profile": "django"
+  },
+  {
+    "id": "django.startup",
+    "title": "Review startup latency",
+    "profile": "django"
+  },
+  {
+    "id": "django.io",
+    "title": "Review IO boundaries",
+    "profile": "django"
+  },
+  {
+    "id": "django.cache",
+    "title": "Review cache semantics",
+    "profile": "django"
+  },
+  {
+    "id": "django.security",
+    "title": "Review security boundaries",
+    "profile": "django"
+  },
+  {
+    "id": "django.permissions",
+    "title": "Review permission checks",
+    "profile": "django"
+  },
+  {
+    "id": "django.privacy",
+    "title": "Review data minimization",
+    "profile": "django"
+  },
+  {
+    "id": "django.accessibility",
+    "title": "Review accessibility",
+    "profile": "django"
+  },
+  {
+    "id": "django.ui",
+    "title": "Review interface",
+    "profile": "django"
+  },
+  {
+    "id": "django.ux",
+    "title": "Review interaction flow",
+    "profile": "django"
+  },
+  {
+    "id": "django.api",
+    "title": "Review API contract",
+    "profile": "django"
+  },
+  {
+    "id": "django.integration",
+    "title": "Review integrations",
+    "profile": "django"
+  },
+  {
+    "id": "django.compatibility",
+    "title": "Review compatibility",
+    "profile": "django"
+  },
+  {
+    "id": "django.portability",
+    "title": "Review portability",
+    "profile": "django"
+  },
+  {
+    "id": "django.regression",
+    "title": "Investigate regression",
+    "profile": "django"
+  },
+  {
+    "id": "django.diff",
+    "title": "Review working changes",
+    "profile": "django"
+  },
+  {
+    "id": "django.refactor",
+    "title": "Plan refactoring",
+    "profile": "django"
+  },
+  {
+    "id": "django.complexity",
+    "title": "Review complexity",
+    "profile": "django"
+  },
+  {
+    "id": "django.deadcode",
+    "title": "Investigate unused code",
+    "profile": "django"
+  },
+  {
+    "id": "django.documentation",
+    "title": "Review documentation",
+    "profile": "django"
+  },
+  {
+    "id": "django.examples",
+    "title": "Review examples",
+    "profile": "django"
+  },
+  {
+    "id": "django.fixtures",
+    "title": "Review test fixtures",
+    "profile": "django"
+  },
+  {
+    "id": "django.edgecases",
+    "title": "Design edge cases",
+    "profile": "django"
+  },
+  {
+    "id": "django.repro",
+    "title": "Create reproduction plan",
+    "profile": "django"
+  },
+  {
+    "id": "django.release",
+    "title": "Review release readiness",
+    "profile": "django"
+  },
+  {
+    "id": "django.ci",
+    "title": "Review continuous integration",
+    "profile": "django"
+  },
+  {
+    "id": "django.migration",
+    "title": "Review migration plan",
+    "profile": "django"
+  },
+  {
+    "id": "django.observability",
+    "title": "Review observability",
+    "profile": "django"
+  },
+  {
+    "id": "django.quality",
+    "title": "Create quality checklist",
+    "profile": "django"
+  },
+  {
+    "id": "django.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "django"
+  },
+  {
+    "id": "flask.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.architecture",
+    "title": "Review architecture",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.dependencies",
+    "title": "Audit dependencies",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.build",
+    "title": "Check build readiness",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.test",
+    "title": "Verify tests",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.lint",
+    "title": "Review lint workflow",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.format",
+    "title": "Review formatting",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.types",
+    "title": "Review type contracts",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.configuration",
+    "title": "Review configuration",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.errors",
+    "title": "Audit error handling",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.logging",
+    "title": "Review logging",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.validation",
+    "title": "Check input validation",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.serialization",
+    "title": "Review serialization",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.state",
+    "title": "Review state management",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.concurrency",
+    "title": "Review concurrency",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.resources",
+    "title": "Review resource lifetime",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.performance",
+    "title": "Plan performance profiling",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.memory",
+    "title": "Review memory usage",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.startup",
+    "title": "Review startup latency",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.io",
+    "title": "Review IO boundaries",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.cache",
+    "title": "Review cache semantics",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.security",
+    "title": "Review security boundaries",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.permissions",
+    "title": "Review permission checks",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.privacy",
+    "title": "Review data minimization",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.accessibility",
+    "title": "Review accessibility",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.ui",
+    "title": "Review interface",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.ux",
+    "title": "Review interaction flow",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.api",
+    "title": "Review API contract",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.integration",
+    "title": "Review integrations",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.compatibility",
+    "title": "Review compatibility",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.portability",
+    "title": "Review portability",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.regression",
+    "title": "Investigate regression",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.diff",
+    "title": "Review working changes",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.refactor",
+    "title": "Plan refactoring",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.complexity",
+    "title": "Review complexity",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.deadcode",
+    "title": "Investigate unused code",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.documentation",
+    "title": "Review documentation",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.examples",
+    "title": "Review examples",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.fixtures",
+    "title": "Review test fixtures",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.edgecases",
+    "title": "Design edge cases",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.repro",
+    "title": "Create reproduction plan",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.release",
+    "title": "Review release readiness",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.ci",
+    "title": "Review continuous integration",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.migration",
+    "title": "Review migration plan",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.observability",
+    "title": "Review observability",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.quality",
+    "title": "Create quality checklist",
+    "profile": "flask"
+  },
+  {
+    "id": "flask.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "flask"
+  },
+  {
+    "id": "dotnet-web.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.architecture",
+    "title": "Review architecture",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.dependencies",
+    "title": "Audit dependencies",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.build",
+    "title": "Check build readiness",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.test",
+    "title": "Verify tests",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.lint",
+    "title": "Review lint workflow",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.format",
+    "title": "Review formatting",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.types",
+    "title": "Review type contracts",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.configuration",
+    "title": "Review configuration",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.errors",
+    "title": "Audit error handling",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.logging",
+    "title": "Review logging",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.validation",
+    "title": "Check input validation",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.serialization",
+    "title": "Review serialization",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.state",
+    "title": "Review state management",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.concurrency",
+    "title": "Review concurrency",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.resources",
+    "title": "Review resource lifetime",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.performance",
+    "title": "Plan performance profiling",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.memory",
+    "title": "Review memory usage",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.startup",
+    "title": "Review startup latency",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.io",
+    "title": "Review IO boundaries",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.cache",
+    "title": "Review cache semantics",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.security",
+    "title": "Review security boundaries",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.permissions",
+    "title": "Review permission checks",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.privacy",
+    "title": "Review data minimization",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.accessibility",
+    "title": "Review accessibility",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.ui",
+    "title": "Review interface",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.ux",
+    "title": "Review interaction flow",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.api",
+    "title": "Review API contract",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.integration",
+    "title": "Review integrations",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.compatibility",
+    "title": "Review compatibility",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.portability",
+    "title": "Review portability",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.regression",
+    "title": "Investigate regression",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.diff",
+    "title": "Review working changes",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.refactor",
+    "title": "Plan refactoring",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.complexity",
+    "title": "Review complexity",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.deadcode",
+    "title": "Investigate unused code",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.documentation",
+    "title": "Review documentation",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.examples",
+    "title": "Review examples",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.fixtures",
+    "title": "Review test fixtures",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.edgecases",
+    "title": "Design edge cases",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.repro",
+    "title": "Create reproduction plan",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.release",
+    "title": "Review release readiness",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.ci",
+    "title": "Review continuous integration",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.migration",
+    "title": "Review migration plan",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.observability",
+    "title": "Review observability",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.quality",
+    "title": "Create quality checklist",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "dotnet-web.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "dotnet-web"
+  },
+  {
+    "id": "flutter.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.architecture",
+    "title": "Review architecture",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.dependencies",
+    "title": "Audit dependencies",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.build",
+    "title": "Check build readiness",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.test",
+    "title": "Verify tests",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.lint",
+    "title": "Review lint workflow",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.format",
+    "title": "Review formatting",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.types",
+    "title": "Review type contracts",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.configuration",
+    "title": "Review configuration",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.errors",
+    "title": "Audit error handling",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.logging",
+    "title": "Review logging",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.validation",
+    "title": "Check input validation",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.serialization",
+    "title": "Review serialization",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.state",
+    "title": "Review state management",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.concurrency",
+    "title": "Review concurrency",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.resources",
+    "title": "Review resource lifetime",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.performance",
+    "title": "Plan performance profiling",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.memory",
+    "title": "Review memory usage",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.startup",
+    "title": "Review startup latency",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.io",
+    "title": "Review IO boundaries",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.cache",
+    "title": "Review cache semantics",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.security",
+    "title": "Review security boundaries",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.permissions",
+    "title": "Review permission checks",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.privacy",
+    "title": "Review data minimization",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.accessibility",
+    "title": "Review accessibility",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.ui",
+    "title": "Review interface",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.ux",
+    "title": "Review interaction flow",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.api",
+    "title": "Review API contract",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.integration",
+    "title": "Review integrations",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.compatibility",
+    "title": "Review compatibility",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.portability",
+    "title": "Review portability",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.regression",
+    "title": "Investigate regression",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.diff",
+    "title": "Review working changes",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.refactor",
+    "title": "Plan refactoring",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.complexity",
+    "title": "Review complexity",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.deadcode",
+    "title": "Investigate unused code",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.documentation",
+    "title": "Review documentation",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.examples",
+    "title": "Review examples",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.fixtures",
+    "title": "Review test fixtures",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.edgecases",
+    "title": "Design edge cases",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.repro",
+    "title": "Create reproduction plan",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.release",
+    "title": "Review release readiness",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.ci",
+    "title": "Review continuous integration",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.migration",
+    "title": "Review migration plan",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.observability",
+    "title": "Review observability",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.quality",
+    "title": "Create quality checklist",
+    "profile": "flutter"
+  },
+  {
+    "id": "flutter.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "flutter"
+  },
+  {
+    "id": "swift.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.architecture",
+    "title": "Review architecture",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.dependencies",
+    "title": "Audit dependencies",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.build",
+    "title": "Check build readiness",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.test",
+    "title": "Verify tests",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.lint",
+    "title": "Review lint workflow",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.format",
+    "title": "Review formatting",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.types",
+    "title": "Review type contracts",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.configuration",
+    "title": "Review configuration",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.errors",
+    "title": "Audit error handling",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.logging",
+    "title": "Review logging",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.validation",
+    "title": "Check input validation",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.serialization",
+    "title": "Review serialization",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.state",
+    "title": "Review state management",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.concurrency",
+    "title": "Review concurrency",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.resources",
+    "title": "Review resource lifetime",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.performance",
+    "title": "Plan performance profiling",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.memory",
+    "title": "Review memory usage",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.startup",
+    "title": "Review startup latency",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.io",
+    "title": "Review IO boundaries",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.cache",
+    "title": "Review cache semantics",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.security",
+    "title": "Review security boundaries",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.permissions",
+    "title": "Review permission checks",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.privacy",
+    "title": "Review data minimization",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.accessibility",
+    "title": "Review accessibility",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.ui",
+    "title": "Review interface",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.ux",
+    "title": "Review interaction flow",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.api",
+    "title": "Review API contract",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.integration",
+    "title": "Review integrations",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.compatibility",
+    "title": "Review compatibility",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.portability",
+    "title": "Review portability",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.regression",
+    "title": "Investigate regression",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.diff",
+    "title": "Review working changes",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.refactor",
+    "title": "Plan refactoring",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.complexity",
+    "title": "Review complexity",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.deadcode",
+    "title": "Investigate unused code",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.documentation",
+    "title": "Review documentation",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.examples",
+    "title": "Review examples",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.fixtures",
+    "title": "Review test fixtures",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.edgecases",
+    "title": "Design edge cases",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.repro",
+    "title": "Create reproduction plan",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.release",
+    "title": "Review release readiness",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.ci",
+    "title": "Review continuous integration",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.migration",
+    "title": "Review migration plan",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.observability",
+    "title": "Review observability",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.quality",
+    "title": "Create quality checklist",
+    "profile": "swift"
+  },
+  {
+    "id": "swift.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "swift"
+  },
+  {
+    "id": "android.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "android"
+  },
+  {
+    "id": "android.architecture",
+    "title": "Review architecture",
+    "profile": "android"
+  },
+  {
+    "id": "android.dependencies",
+    "title": "Audit dependencies",
+    "profile": "android"
+  },
+  {
+    "id": "android.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "android"
+  },
+  {
+    "id": "android.build",
+    "title": "Check build readiness",
+    "profile": "android"
+  },
+  {
+    "id": "android.test",
+    "title": "Verify tests",
+    "profile": "android"
+  },
+  {
+    "id": "android.lint",
+    "title": "Review lint workflow",
+    "profile": "android"
+  },
+  {
+    "id": "android.format",
+    "title": "Review formatting",
+    "profile": "android"
+  },
+  {
+    "id": "android.types",
+    "title": "Review type contracts",
+    "profile": "android"
+  },
+  {
+    "id": "android.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "android"
+  },
+  {
+    "id": "android.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "android"
+  },
+  {
+    "id": "android.configuration",
+    "title": "Review configuration",
+    "profile": "android"
+  },
+  {
+    "id": "android.errors",
+    "title": "Audit error handling",
+    "profile": "android"
+  },
+  {
+    "id": "android.logging",
+    "title": "Review logging",
+    "profile": "android"
+  },
+  {
+    "id": "android.validation",
+    "title": "Check input validation",
+    "profile": "android"
+  },
+  {
+    "id": "android.serialization",
+    "title": "Review serialization",
+    "profile": "android"
+  },
+  {
+    "id": "android.state",
+    "title": "Review state management",
+    "profile": "android"
+  },
+  {
+    "id": "android.concurrency",
+    "title": "Review concurrency",
+    "profile": "android"
+  },
+  {
+    "id": "android.resources",
+    "title": "Review resource lifetime",
+    "profile": "android"
+  },
+  {
+    "id": "android.performance",
+    "title": "Plan performance profiling",
+    "profile": "android"
+  },
+  {
+    "id": "android.memory",
+    "title": "Review memory usage",
+    "profile": "android"
+  },
+  {
+    "id": "android.startup",
+    "title": "Review startup latency",
+    "profile": "android"
+  },
+  {
+    "id": "android.io",
+    "title": "Review IO boundaries",
+    "profile": "android"
+  },
+  {
+    "id": "android.cache",
+    "title": "Review cache semantics",
+    "profile": "android"
+  },
+  {
+    "id": "android.security",
+    "title": "Review security boundaries",
+    "profile": "android"
+  },
+  {
+    "id": "android.permissions",
+    "title": "Review permission checks",
+    "profile": "android"
+  },
+  {
+    "id": "android.privacy",
+    "title": "Review data minimization",
+    "profile": "android"
+  },
+  {
+    "id": "android.accessibility",
+    "title": "Review accessibility",
+    "profile": "android"
+  },
+  {
+    "id": "android.ui",
+    "title": "Review interface",
+    "profile": "android"
+  },
+  {
+    "id": "android.ux",
+    "title": "Review interaction flow",
+    "profile": "android"
+  },
+  {
+    "id": "android.api",
+    "title": "Review API contract",
+    "profile": "android"
+  },
+  {
+    "id": "android.integration",
+    "title": "Review integrations",
+    "profile": "android"
+  },
+  {
+    "id": "android.compatibility",
+    "title": "Review compatibility",
+    "profile": "android"
+  },
+  {
+    "id": "android.portability",
+    "title": "Review portability",
+    "profile": "android"
+  },
+  {
+    "id": "android.regression",
+    "title": "Investigate regression",
+    "profile": "android"
+  },
+  {
+    "id": "android.diff",
+    "title": "Review working changes",
+    "profile": "android"
+  },
+  {
+    "id": "android.refactor",
+    "title": "Plan refactoring",
+    "profile": "android"
+  },
+  {
+    "id": "android.complexity",
+    "title": "Review complexity",
+    "profile": "android"
+  },
+  {
+    "id": "android.deadcode",
+    "title": "Investigate unused code",
+    "profile": "android"
+  },
+  {
+    "id": "android.documentation",
+    "title": "Review documentation",
+    "profile": "android"
+  },
+  {
+    "id": "android.examples",
+    "title": "Review examples",
+    "profile": "android"
+  },
+  {
+    "id": "android.fixtures",
+    "title": "Review test fixtures",
+    "profile": "android"
+  },
+  {
+    "id": "android.edgecases",
+    "title": "Design edge cases",
+    "profile": "android"
+  },
+  {
+    "id": "android.repro",
+    "title": "Create reproduction plan",
+    "profile": "android"
+  },
+  {
+    "id": "android.release",
+    "title": "Review release readiness",
+    "profile": "android"
+  },
+  {
+    "id": "android.ci",
+    "title": "Review continuous integration",
+    "profile": "android"
+  },
+  {
+    "id": "android.migration",
+    "title": "Review migration plan",
+    "profile": "android"
+  },
+  {
+    "id": "android.observability",
+    "title": "Review observability",
+    "profile": "android"
+  },
+  {
+    "id": "android.quality",
+    "title": "Create quality checklist",
+    "profile": "android"
+  },
+  {
+    "id": "android.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "android"
+  },
+  {
+    "id": "unity.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.architecture",
+    "title": "Review architecture",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.dependencies",
+    "title": "Audit dependencies",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.build",
+    "title": "Check build readiness",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.test",
+    "title": "Verify tests",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.lint",
+    "title": "Review lint workflow",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.format",
+    "title": "Review formatting",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.types",
+    "title": "Review type contracts",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.configuration",
+    "title": "Review configuration",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.errors",
+    "title": "Audit error handling",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.logging",
+    "title": "Review logging",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.validation",
+    "title": "Check input validation",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.serialization",
+    "title": "Review serialization",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.state",
+    "title": "Review state management",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.concurrency",
+    "title": "Review concurrency",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.resources",
+    "title": "Review resource lifetime",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.performance",
+    "title": "Plan performance profiling",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.memory",
+    "title": "Review memory usage",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.startup",
+    "title": "Review startup latency",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.io",
+    "title": "Review IO boundaries",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.cache",
+    "title": "Review cache semantics",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.security",
+    "title": "Review security boundaries",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.permissions",
+    "title": "Review permission checks",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.privacy",
+    "title": "Review data minimization",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.accessibility",
+    "title": "Review accessibility",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.ui",
+    "title": "Review interface",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.ux",
+    "title": "Review interaction flow",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.api",
+    "title": "Review API contract",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.integration",
+    "title": "Review integrations",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.compatibility",
+    "title": "Review compatibility",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.portability",
+    "title": "Review portability",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.regression",
+    "title": "Investigate regression",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.diff",
+    "title": "Review working changes",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.refactor",
+    "title": "Plan refactoring",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.complexity",
+    "title": "Review complexity",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.deadcode",
+    "title": "Investigate unused code",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.documentation",
+    "title": "Review documentation",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.examples",
+    "title": "Review examples",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.fixtures",
+    "title": "Review test fixtures",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.edgecases",
+    "title": "Design edge cases",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.repro",
+    "title": "Create reproduction plan",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.release",
+    "title": "Review release readiness",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.ci",
+    "title": "Review continuous integration",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.migration",
+    "title": "Review migration plan",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.observability",
+    "title": "Review observability",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.quality",
+    "title": "Create quality checklist",
+    "profile": "unity"
+  },
+  {
+    "id": "unity.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "unity"
+  },
+  {
+    "id": "unreal.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.architecture",
+    "title": "Review architecture",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.dependencies",
+    "title": "Audit dependencies",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.build",
+    "title": "Check build readiness",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.test",
+    "title": "Verify tests",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.lint",
+    "title": "Review lint workflow",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.format",
+    "title": "Review formatting",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.types",
+    "title": "Review type contracts",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.configuration",
+    "title": "Review configuration",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.errors",
+    "title": "Audit error handling",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.logging",
+    "title": "Review logging",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.validation",
+    "title": "Check input validation",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.serialization",
+    "title": "Review serialization",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.state",
+    "title": "Review state management",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.concurrency",
+    "title": "Review concurrency",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.resources",
+    "title": "Review resource lifetime",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.performance",
+    "title": "Plan performance profiling",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.memory",
+    "title": "Review memory usage",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.startup",
+    "title": "Review startup latency",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.io",
+    "title": "Review IO boundaries",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.cache",
+    "title": "Review cache semantics",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.security",
+    "title": "Review security boundaries",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.permissions",
+    "title": "Review permission checks",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.privacy",
+    "title": "Review data minimization",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.accessibility",
+    "title": "Review accessibility",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.ui",
+    "title": "Review interface",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.ux",
+    "title": "Review interaction flow",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.api",
+    "title": "Review API contract",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.integration",
+    "title": "Review integrations",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.compatibility",
+    "title": "Review compatibility",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.portability",
+    "title": "Review portability",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.regression",
+    "title": "Investigate regression",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.diff",
+    "title": "Review working changes",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.refactor",
+    "title": "Plan refactoring",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.complexity",
+    "title": "Review complexity",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.deadcode",
+    "title": "Investigate unused code",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.documentation",
+    "title": "Review documentation",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.examples",
+    "title": "Review examples",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.fixtures",
+    "title": "Review test fixtures",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.edgecases",
+    "title": "Design edge cases",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.repro",
+    "title": "Create reproduction plan",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.release",
+    "title": "Review release readiness",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.ci",
+    "title": "Review continuous integration",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.migration",
+    "title": "Review migration plan",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.observability",
+    "title": "Review observability",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.quality",
+    "title": "Create quality checklist",
+    "profile": "unreal"
+  },
+  {
+    "id": "unreal.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "unreal"
+  },
+  {
+    "id": "godot.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.architecture",
+    "title": "Review architecture",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.dependencies",
+    "title": "Audit dependencies",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.build",
+    "title": "Check build readiness",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.test",
+    "title": "Verify tests",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.lint",
+    "title": "Review lint workflow",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.format",
+    "title": "Review formatting",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.types",
+    "title": "Review type contracts",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.configuration",
+    "title": "Review configuration",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.errors",
+    "title": "Audit error handling",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.logging",
+    "title": "Review logging",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.validation",
+    "title": "Check input validation",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.serialization",
+    "title": "Review serialization",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.state",
+    "title": "Review state management",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.concurrency",
+    "title": "Review concurrency",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.resources",
+    "title": "Review resource lifetime",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.performance",
+    "title": "Plan performance profiling",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.memory",
+    "title": "Review memory usage",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.startup",
+    "title": "Review startup latency",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.io",
+    "title": "Review IO boundaries",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.cache",
+    "title": "Review cache semantics",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.security",
+    "title": "Review security boundaries",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.permissions",
+    "title": "Review permission checks",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.privacy",
+    "title": "Review data minimization",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.accessibility",
+    "title": "Review accessibility",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.ui",
+    "title": "Review interface",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.ux",
+    "title": "Review interaction flow",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.api",
+    "title": "Review API contract",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.integration",
+    "title": "Review integrations",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.compatibility",
+    "title": "Review compatibility",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.portability",
+    "title": "Review portability",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.regression",
+    "title": "Investigate regression",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.diff",
+    "title": "Review working changes",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.refactor",
+    "title": "Plan refactoring",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.complexity",
+    "title": "Review complexity",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.deadcode",
+    "title": "Investigate unused code",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.documentation",
+    "title": "Review documentation",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.examples",
+    "title": "Review examples",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.fixtures",
+    "title": "Review test fixtures",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.edgecases",
+    "title": "Design edge cases",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.repro",
+    "title": "Create reproduction plan",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.release",
+    "title": "Review release readiness",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.ci",
+    "title": "Review continuous integration",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.migration",
+    "title": "Review migration plan",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.observability",
+    "title": "Review observability",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.quality",
+    "title": "Create quality checklist",
+    "profile": "godot"
+  },
+  {
+    "id": "godot.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "godot"
+  },
+  {
+    "id": "cuda.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.architecture",
+    "title": "Review architecture",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.dependencies",
+    "title": "Audit dependencies",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.build",
+    "title": "Check build readiness",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.test",
+    "title": "Verify tests",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.lint",
+    "title": "Review lint workflow",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.format",
+    "title": "Review formatting",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.types",
+    "title": "Review type contracts",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.configuration",
+    "title": "Review configuration",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.errors",
+    "title": "Audit error handling",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.logging",
+    "title": "Review logging",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.validation",
+    "title": "Check input validation",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.serialization",
+    "title": "Review serialization",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.state",
+    "title": "Review state management",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.concurrency",
+    "title": "Review concurrency",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.resources",
+    "title": "Review resource lifetime",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.performance",
+    "title": "Plan performance profiling",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.memory",
+    "title": "Review memory usage",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.startup",
+    "title": "Review startup latency",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.io",
+    "title": "Review IO boundaries",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.cache",
+    "title": "Review cache semantics",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.security",
+    "title": "Review security boundaries",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.permissions",
+    "title": "Review permission checks",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.privacy",
+    "title": "Review data minimization",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.accessibility",
+    "title": "Review accessibility",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.ui",
+    "title": "Review interface",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.ux",
+    "title": "Review interaction flow",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.api",
+    "title": "Review API contract",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.integration",
+    "title": "Review integrations",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.compatibility",
+    "title": "Review compatibility",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.portability",
+    "title": "Review portability",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.regression",
+    "title": "Investigate regression",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.diff",
+    "title": "Review working changes",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.refactor",
+    "title": "Plan refactoring",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.complexity",
+    "title": "Review complexity",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.deadcode",
+    "title": "Investigate unused code",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.documentation",
+    "title": "Review documentation",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.examples",
+    "title": "Review examples",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.fixtures",
+    "title": "Review test fixtures",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.edgecases",
+    "title": "Design edge cases",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.repro",
+    "title": "Create reproduction plan",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.release",
+    "title": "Review release readiness",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.ci",
+    "title": "Review continuous integration",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.migration",
+    "title": "Review migration plan",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.observability",
+    "title": "Review observability",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.quality",
+    "title": "Create quality checklist",
+    "profile": "cuda"
+  },
+  {
+    "id": "cuda.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "cuda"
+  },
+  {
+    "id": "ml.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.architecture",
+    "title": "Review architecture",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.dependencies",
+    "title": "Audit dependencies",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.build",
+    "title": "Check build readiness",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.test",
+    "title": "Verify tests",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.lint",
+    "title": "Review lint workflow",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.format",
+    "title": "Review formatting",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.types",
+    "title": "Review type contracts",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.configuration",
+    "title": "Review configuration",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.errors",
+    "title": "Audit error handling",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.logging",
+    "title": "Review logging",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.validation",
+    "title": "Check input validation",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.serialization",
+    "title": "Review serialization",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.state",
+    "title": "Review state management",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.concurrency",
+    "title": "Review concurrency",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.resources",
+    "title": "Review resource lifetime",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.performance",
+    "title": "Plan performance profiling",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.memory",
+    "title": "Review memory usage",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.startup",
+    "title": "Review startup latency",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.io",
+    "title": "Review IO boundaries",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.cache",
+    "title": "Review cache semantics",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.security",
+    "title": "Review security boundaries",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.permissions",
+    "title": "Review permission checks",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.privacy",
+    "title": "Review data minimization",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.accessibility",
+    "title": "Review accessibility",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.ui",
+    "title": "Review interface",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.ux",
+    "title": "Review interaction flow",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.api",
+    "title": "Review API contract",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.integration",
+    "title": "Review integrations",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.compatibility",
+    "title": "Review compatibility",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.portability",
+    "title": "Review portability",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.regression",
+    "title": "Investigate regression",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.diff",
+    "title": "Review working changes",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.refactor",
+    "title": "Plan refactoring",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.complexity",
+    "title": "Review complexity",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.deadcode",
+    "title": "Investigate unused code",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.documentation",
+    "title": "Review documentation",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.examples",
+    "title": "Review examples",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.fixtures",
+    "title": "Review test fixtures",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.edgecases",
+    "title": "Design edge cases",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.repro",
+    "title": "Create reproduction plan",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.release",
+    "title": "Review release readiness",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.ci",
+    "title": "Review continuous integration",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.migration",
+    "title": "Review migration plan",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.observability",
+    "title": "Review observability",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.quality",
+    "title": "Create quality checklist",
+    "profile": "ml"
+  },
+  {
+    "id": "ml.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "ml"
+  },
+  {
+    "id": "sql.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.architecture",
+    "title": "Review architecture",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.dependencies",
+    "title": "Audit dependencies",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.build",
+    "title": "Check build readiness",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.test",
+    "title": "Verify tests",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.lint",
+    "title": "Review lint workflow",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.format",
+    "title": "Review formatting",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.types",
+    "title": "Review type contracts",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.configuration",
+    "title": "Review configuration",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.errors",
+    "title": "Audit error handling",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.logging",
+    "title": "Review logging",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.validation",
+    "title": "Check input validation",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.serialization",
+    "title": "Review serialization",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.state",
+    "title": "Review state management",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.concurrency",
+    "title": "Review concurrency",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.resources",
+    "title": "Review resource lifetime",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.performance",
+    "title": "Plan performance profiling",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.memory",
+    "title": "Review memory usage",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.startup",
+    "title": "Review startup latency",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.io",
+    "title": "Review IO boundaries",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.cache",
+    "title": "Review cache semantics",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.security",
+    "title": "Review security boundaries",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.permissions",
+    "title": "Review permission checks",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.privacy",
+    "title": "Review data minimization",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.accessibility",
+    "title": "Review accessibility",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.ui",
+    "title": "Review interface",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.ux",
+    "title": "Review interaction flow",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.api",
+    "title": "Review API contract",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.integration",
+    "title": "Review integrations",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.compatibility",
+    "title": "Review compatibility",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.portability",
+    "title": "Review portability",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.regression",
+    "title": "Investigate regression",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.diff",
+    "title": "Review working changes",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.refactor",
+    "title": "Plan refactoring",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.complexity",
+    "title": "Review complexity",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.deadcode",
+    "title": "Investigate unused code",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.documentation",
+    "title": "Review documentation",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.examples",
+    "title": "Review examples",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.fixtures",
+    "title": "Review test fixtures",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.edgecases",
+    "title": "Design edge cases",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.repro",
+    "title": "Create reproduction plan",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.release",
+    "title": "Review release readiness",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.ci",
+    "title": "Review continuous integration",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.migration",
+    "title": "Review migration plan",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.observability",
+    "title": "Review observability",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.quality",
+    "title": "Create quality checklist",
+    "profile": "sql"
+  },
+  {
+    "id": "sql.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "sql"
+  },
+  {
+    "id": "infra.inventory",
+    "title": "Map entrypoints and layout",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.architecture",
+    "title": "Review architecture",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.dependencies",
+    "title": "Audit dependencies",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.onboarding",
+    "title": "Create onboarding guide",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.build",
+    "title": "Check build readiness",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.test",
+    "title": "Verify tests",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.lint",
+    "title": "Review lint workflow",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.format",
+    "title": "Review formatting",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.types",
+    "title": "Review type contracts",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.interfaces",
+    "title": "Inspect module interfaces",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.entrypoints",
+    "title": "Find entrypoints",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.configuration",
+    "title": "Review configuration",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.errors",
+    "title": "Audit error handling",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.logging",
+    "title": "Review logging",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.validation",
+    "title": "Check input validation",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.serialization",
+    "title": "Review serialization",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.state",
+    "title": "Review state management",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.concurrency",
+    "title": "Review concurrency",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.resources",
+    "title": "Review resource lifetime",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.performance",
+    "title": "Plan performance profiling",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.memory",
+    "title": "Review memory usage",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.startup",
+    "title": "Review startup latency",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.io",
+    "title": "Review IO boundaries",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.cache",
+    "title": "Review cache semantics",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.security",
+    "title": "Review security boundaries",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.permissions",
+    "title": "Review permission checks",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.privacy",
+    "title": "Review data minimization",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.accessibility",
+    "title": "Review accessibility",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.ui",
+    "title": "Review interface",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.ux",
+    "title": "Review interaction flow",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.api",
+    "title": "Review API contract",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.integration",
+    "title": "Review integrations",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.compatibility",
+    "title": "Review compatibility",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.portability",
+    "title": "Review portability",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.regression",
+    "title": "Investigate regression",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.diff",
+    "title": "Review working changes",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.refactor",
+    "title": "Plan refactoring",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.complexity",
+    "title": "Review complexity",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.deadcode",
+    "title": "Investigate unused code",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.documentation",
+    "title": "Review documentation",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.examples",
+    "title": "Review examples",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.fixtures",
+    "title": "Review test fixtures",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.edgecases",
+    "title": "Design edge cases",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.repro",
+    "title": "Create reproduction plan",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.release",
+    "title": "Review release readiness",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.ci",
+    "title": "Review continuous integration",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.migration",
+    "title": "Review migration plan",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.observability",
+    "title": "Review observability",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.quality",
+    "title": "Create quality checklist",
+    "profile": "infra"
+  },
+  {
+    "id": "infra.handoff",
+    "title": "Prepare engineering handoff",
+    "profile": "infra"
+  }
+]
